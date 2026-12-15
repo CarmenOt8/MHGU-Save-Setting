@@ -28,8 +28,8 @@ Please make sure to back up your original save data before making any modificati
 
 Credits
 
-- CarmenOt8 – Original developer.
-- Silberjontheon – Credits and acknowledgements.
+- CarmenOt8
+- Silverjontheon
 
 Trademarks
 
