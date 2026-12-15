@@ -29,7 +29,7 @@ Please make sure to back up your original save data before making any modificati
 Credits
 
 - CarmenOt8
-- Silverjontheon
+- Silverjolteon
 
 Trademarks
 
