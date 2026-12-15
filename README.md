@@ -13,7 +13,7 @@ Features
 - Replace an existing character slot with another character's save data.
 - Copy, transfer, or swap character data between save slots.
 - Modify character information and other supported save data.
-- Manage and customize existing save slots without starting a new game.
+
 
 Development
 
