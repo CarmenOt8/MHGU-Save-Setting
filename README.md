@@ -1,16 +1,19 @@
-# MHGU-Save-Setting
-MHGU save data setting – Change your character's name and gender.
 MHGU Save Setting
 
 A simple save data editing tool for Monster Hunter Generations Ultimate (MHGU).
 
-This application allows players to modify their character's identity by changing their in-game name and gender without having to start a new game.
+This application allows players to modify and manage their game save data without having to start a new game.
 
 Features
 
 - Change your character's name.
 - Change your character's gender.
 - Edit existing MHGU save data.
+- Add or unlock downloadable content (DLC).
+- Replace an existing character slot with another character's save data.
+- Copy, transfer, or swap character data between save slots.
+- Modify character information and other supported save data.
+- Manage and customize existing save slots without starting a new game.
 
 Development
 
@@ -29,7 +32,7 @@ Please make sure to back up your original save data before making any modificati
 Credits
 
 - CarmenOt8
-- Silverjolteon
+- SilverJolteon
 
 Trademarks
 
