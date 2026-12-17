@@ -1,19 +1,20 @@
 MHGU Save Setting
 
-A simple save data editing tool for Monster Hunter Generations Ultimate (MHGU).
+A simple save data editing and management tool for Monster Hunter Generations Ultimate (MHGU) and Monster Hunter XX (MHXX).
 
-This application allows players to modify and manage their game save data without having to start a new game.
+MHGU Save Setting allows players to edit, manage, and customize supported game save data without having to start a new game.
 
 Features
 
-- Change your character's name.
-- Change your character's gender.
-- Edit existing MHGU save data.
-- Add or unlock downloadable content (DLC).
-- Replace an existing character slot with another character's save data.
-- Copy, transfer, or swap character data between save slots.
-- Modify character information and other supported save data.
-
+- Character Name Editor – Change your character's name.
+- Character Gender Editor – Change your character's gender.
+- Save Data Editing – Modify supported character information and save data.
+- DLC Management – Add or unlock downloadable content (DLC).
+- Save Manager – Manage game save data, install DLC, and perform other save-related operations.
+- Character Slot Management – Replace an existing character slot with another character's save data.
+- Save Data Transfer – Copy, transfer, or swap character data between save slots.
+- Mod Installation – Add and install game mods directly through the application. This feature only supports MHGU and ZIP archive files.
+- Game Folder Management – Manage game folders and installed mods.
 
 Development
 
@@ -36,4 +37,4 @@ Credits
 
 Trademarks
 
-Monster Hunter Generations Ultimate is a trademark of Capcom. This project is an unofficial fan-made tool and is not affiliated with, endorsed by, or associated with Capcom.
+Monster Hunter Generations Ultimate and Monster Hunter XX are trademarks of Capcom. This project is an unofficial fan-made tool and is not affiliated with, endorsed by, or associated with Capcom.
