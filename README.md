@@ -32,8 +32,8 @@ Please make sure to back up your original save data before making any modificati
 
 Credits
 
-- CarmenOt8
-- SilverJolteon
+@CarmenOt8
+@SilverJolteon
 
 Trademarks
 
